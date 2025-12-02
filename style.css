@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.mondrian {
+  border-collapse: collapse;
+  border: 10px solid black;
+  width: 450px;
+  height: 450px;
+  table-layout: fixed;
+}
+
+.mondrian td {
+  border: 10px solid black;
+  width: 60px;
+  height: 60px;
+}
+
+.white {
+  background: white;
+}
+
+.red {
+  background: #E61919;
+}
+
+.yellow {
+  background: #F5DE19;
+}
+
+.blue {
+  background: #1626F0;
+}
+
+.black {
+  background: black;
+}
